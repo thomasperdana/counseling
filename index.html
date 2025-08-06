@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Powered Training Module: Guiding Couples Through the Crisis of Divorce</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+
+      body {
+          background: linear-gradient(135deg, #0c1445 0%, #1a237e 30%, #283593 70%, #3949ab 100%);
+          color: #e0e0ff;
+          line-height: 1.6;
+          min-height: 100vh;
+          padding: 15px;
+          position: relative;
+          overflow-x: hidden;
+      }
+
+
+      body::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: radial-gradient(circle at 10% 20%, rgba(63, 81, 181, 0.2) 0%, rgba(13, 19, 76, 0) 40%);
+          z-index: -1;
+      }
+
+
+      .container {
+          max-width: 800px;
+          margin: 0 auto;
+      }
+
+
+      header {
+          text-align: center;
+          padding: 30px 15px;
+          position: relative;
+          margin-bottom: 20px;
+      }
+
+
+      .logo {
+          font-size: 2rem;
+          margin-bottom: 10px;
+          color: #bb86fc;
+      }
+
+
+      h1 {
+          font-size: 2.5rem;
+          margin-bottom: 15px;
+          text-shadow: 0 0 10px rgba(187, 134, 252, 0.5);
+          background: linear-gradient(to right, #e0e0ff, #bb86fc);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          letter-spacing: 1px;
+      }
+
+
+      .subtitle {
+          font-size: 1.2rem;
+          max-width: 800px;
+          margin: 0 auto 20px;
+          color: #bbdefb;
+          font-weight: 300;
+      }
+
+
+      .intro {
+          background: rgba(25, 33, 104, 0.6);
+          border-radius: 15px;
+          padding: 20px;
+          margin: 20px auto;
+          box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+          border: 1px solid rgba(187, 134, 252, 0.2);
+          backdrop-filter: blur(10px);
+      }
+
+
+      .intro p {
+          font-size: 1.1rem;
+          margin-bottom: 15px;
+          text-align: center;
+      }
+
+
+      .modules {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+          margin-top: 30px;
+      }
+
+
+      .module {
+          background: rgba(25, 33, 104, 0.6);
+          border-radius: 15px;
+          padding: 20px;
+          box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+          border: 1px solid rgba(187, 134, 252, 0.2);
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+          backdrop-filter: blur(10px);
+      }
+
+
+      .module:hover {
+          transform: translateY(-3px);
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+          border-color: rgba(187, 134, 252, 0.4);
+      }
+
+
+      .module-header {
+          display: flex;
+          align-items: center;
+          margin-bottom: 15px;
+          padding-bottom: 10px;
+          border-bottom: 1px solid rgba(187, 134, 252, 0.3);
+      }
+
+
+      .module-number {
+          background: linear-gradient(135deg, #5c6bc0, #3949ab);
+          width: 45px;
+          height: 45px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.3rem;
+          font-weight: bold;
+          margin-right: 12px;
+          box-shadow: 0 0 10px rgba(92, 107, 192, 0.5);
+          flex-shrink: 0;
+      }
+
+
+      .module-title {
+          font-size: 1.6rem;
+          color: #bbdefb;
+      }
+
+
+      .module-subtitle {
+          font-size: 1rem;
+          color: #9fa8da;
+          margin-top: 3px;
+          font-style: italic;
+      }
+
+
+      .questions {
+          margin-top: 15px;
+      }
+
+
+      .question {
+          background: rgba(30, 39, 119, 0.4);
+          border-radius: 10px;
+          padding: 15px;
+          margin-bottom: 15px;
+          border-left: 3px solid #5c6bc0;
+      }
+
+
+      .question-title {
+          font-size: 1.1rem;
+          margin-bottom: 10px;
+          color: #bbdefb;
+          display: flex;
+          align-items: flex-start;
+      }
+
+
+      .question-title i {
+          margin-right: 8px;
+          color: #bb86fc;
+          margin-top: 3px;
+      }
+
+
+      footer {
+          text-align: center;
+          padding: 30px 15px;
+          margin-top: 40px;
+          color: #9fa8da;
+          font-size: 0.9rem;
+          border-top: 1px solid rgba(187, 134, 252, 0.2);
+      }
+
+
+      /* Mobile-first media queries */
+      @media (max-width: 768px) {
+          body {
+              padding: 12px;
+          }
+         
+          header {
+              padding: 25px 10px;
+          }
+         
+          h1 {
+              font-size: 2.2rem;
+          }
+        
+          .subtitle {
+              font-size: 1.1rem;
+          }
+        
+          .intro {
+              padding: 18px;
+          }
+        
+          .intro p {
+              font-size: 1rem;
+          }
+        
+          .module {
+              padding: 18px;
+          }
+        
+          .module-header {
+              flex-direction: column;
+              align-items: flex-start;
+          }
+        
+          .module-number {
+              margin-bottom: 10px;
+          }
+        
+          .module-title {
+              font-size: 1.5rem;
+          }
+      }
+
+
+      @media (max-width: 480px) {
+          body {
+              padding: 10px;
+          }
+         
+          header {
+              padding: 20px 8px;
+          }
+         
+          h1 {
+              font-size: 1.8rem;
+          }
+        
+          .subtitle {
+              font-size: 1rem;
+          }
+        
+          .logo {
+              font-size: 1.8rem;
+          }
+        
+          .intro {
+              padding: 15px;
+              margin: 15px auto;
+          }
+        
+          .intro p {
+              font-size: 0.95rem;
+          }
+        
+          .modules {
+              gap: 15px;
+              margin-top: 20px;
+          }
+        
+          .module {
+              padding: 15px;
+          }
+        
+          .module-title {
+              font-size: 1.4rem;
+          }
+        
+          .module-subtitle {
+              font-size: 0.9rem;
+          }
+        
+          .question {
+              padding: 12px;
+          }
+        
+          .question-title {
+              font-size: 1rem;
+          }
+        
+          footer {
+              padding: 25px 10px;
+              font-size: 0.8rem;
+          }
+      }
+     
+      /* Additional mobile enhancements */
+      @media (max-width: 360px) {
+          h1 {
+              font-size: 1.6rem;
+          }
+         
+          .module-title {
+              font-size: 1.3rem;
+          }
+         
+          .question-title {
+              font-size: 0.95rem;
+          }
+      }
+  </style>
+</head>
+<body>
+  <div class="container">
+      <header>
+          <div class="logo">
+              <i class="fas fa-heart-broken"></i>
+          </div>
+          <h1>AI-Powered Training Module: Guiding Couples Through the Crisis of Divorce</h1>
+          <p class="subtitle">A Comprehensive Guide for Bible Counselors Using KJV Principles</p>
+      </header>
+
+
+      <section class="intro">
+          <p>Of course. Executing the Super Prompt now.</p>
+          <p>Here is a collection of prompts designed for an AI-powered training simulator. These will help new Bible counselors learn how to handle a couple considering divorce, with all principles and scripture rooted in the King James Version (KJV) of the Bible.</p>
+      </section>
+
+
+      <div class="modules">
+          <!-- Section 1 -->
+          <div class="module">
+              <div class="module-header">
+                  <div class="module-number">1</div>
+                  <div>
+                      <h2 class="module-title">Foundational Prompts</h2>
+                      <p class="module-subtitle">Establishing a solid biblical and ethical foundation</p>
+                  </div>
+              </div>
+              <div class="questions">
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-bible"></i>
+                          <span>Prompt 1</span>
+                      </div>
+                      <p>"Dr. Grant, I am a new counselor about to meet a couple on the brink of divorce. Before I see them, please generate a foundational document for me. Start with a summary of God's design for marriage as an unbreakable covenant, citing key KJV scriptures like Genesis 2:24, Malachi 2:16, and Matthew 19:6. Then, explain the two primary biblical permissions for divorce—adultery (Matthew 19:9) and abandonment by an unbelieving spouse (1 Corinthians 7:15). Conclude with a statement on the counselor's primary role as a minister of reconciliation, emphasizing 2 Corinthians 5:18."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-user-check"></i>
+                          <span>Prompt 2</span>
+                      </div>
+                      <p>"Generate a list of five critical 'Counselor's Self-Check Questions' a new counselor should ask themselves before their first session with a couple in crisis. These questions should probe for potential biases regarding divorce, ensure their spiritual readiness, and confirm their reliance on the Holy Spirit rather than personal wisdom. For each question, provide a brief explanation of why it is important."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-gavel"></i>
+                          <span>Prompt 3</span>
+                      </div>
+                      <p>"I need to understand the ethical lines I cannot cross. Create a scenario where a couple, John and Mary, are in their first session. John is angry and verbally harsh, while Mary is withdrawn and fearful. Generate a dialogue where the AI (as John and Mary) tests the trainee's ability to maintain control of the session, establish ground rules for communication based on Ephesians 4:29, and identify potential signs of emotional abuse without immediately making accusations. The AI should evaluate the trainee's response for its balance of grace and truth."</p>
+                  </div>
+              </div>
+          </div>
+
+
+          <!-- Section 2 -->
+          <div class="module">
+              <div class="module-header">
+                  <div class="module-number">2</div>
+                  <div>
+                      <h2 class="module-title">Initial Session Prompts</h2>
+                      <p class="module-subtitle">Information gathering, de-escalation, and setting the counseling framework</p>
+                  </div>
+              </div>
+              <div class="questions">
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-handshake"></i>
+                          <span>Prompt 1</span>
+                      </div>
+                      <p>"Simulate the opening 15 minutes of a first counseling session. The AI will role-play as 'Tom' and 'Sarah.' Tom begins by saying, 'I'm only here because my wife made me come. I think we're done.' Sarah is crying and says, 'I don't know what else to do.' Your task as the trainee is to respond. The AI should then evaluate your response based on your ability to: A) Acknowledge both spouses' pain without taking sides. B) Gently introduce the concept of hope and God's role in healing. C) Clearly outline the structure, goals, and expectations for the counseling process."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-balance-scale"></i>
+                          <span>Prompt 2</span>
+                      </div>
+                      <p>"Generate a scenario where a couple is giving conflicting stories about the reasons for their potential divorce. The husband, 'Daniel,' blames their financial problems and his wife's spending. The wife, 'Laura,' claims the real issue is Daniel's emotional distance and addiction to work. As the trainee, your task is to ask clarifying questions to gently probe for the heart of the matter, referencing Proverbs 18:17 ('He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.'). The AI should assess how well you navigate the conflicting narratives to seek the underlying truth."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-pray"></i>
+                          <span>Prompt 3</span>
+                      </div>
+                      <p>"Create a dialogue where the trainee must lead a couple in a closing prayer at the end of a very tense first session. The AI, playing the couple, has just spent the session arguing. The trainee's prayer must be carefully worded to be inclusive of both individuals, commit the process to God, ask for wisdom and softened hearts, and avoid language that sounds preachy or assigns blame. The AI will provide feedback on the prayer's tone and appropriateness."</p>
+                  </div>
+              </div>
+          </div>
+
+
+          <!-- Section 3 -->
+          <div class="module">
+              <div class="module-header">
+                  <div class="module-number">3</div>
+                  <div>
+                      <h2 class="module-title">Core Issues Prompts</h2>
+                      <p class="module-subtitle">Addressing common root causes of marital strife biblically</p>
+                  </div>
+              </div>
+              <div class="questions">
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-comments"></i>
+                          <span>Prompt 1</span>
+                      </div>
+                      <p>"Simulate a session focused on a communication breakdown. The wife feels ignored and unheard, referencing Proverbs 18:13. The husband feels constantly criticized and disrespected, referencing Ephesians 5:33. Generate a dialogue where the trainee must teach the couple the biblical concept of 'speaking the truth in love' (Ephesians 4:15). The trainee must provide them with a practical, take-home exercise to practice active listening and respectful communication this week."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-heart-crack"></i>
+                          <span>Prompt 2</span>
+                      </div>
+                      <p>"Generate a scenario centered on the aftermath of infidelity. The wife has had an affair and has repented, but the husband is consumed by bitterness and hurt, unable to forgive. He quotes Matthew 19:9, stating he has a right to divorce her. The trainee's task is to counsel the husband on the biblical call to forgiveness, referencing the parable of the unmerciful servant in Matthew 18:21-35, while fully validating the depth of his pain. The AI should evaluate the trainee's ability to balance the permission for divorce with the higher call to forgiveness and reconciliation."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-praying-hands"></i>
+                          <span>Prompt 3</span>
+                      </div>
+                      <p>"Create a scenario where a couple's marriage is suffering from spiritual disconnect. One spouse is growing in their faith, while the other has become apathetic and sees church and prayer as a 'waste of time.' The believing spouse feels they are 'unequally yoked' (2 Corinthians 6:14), even though both are Christians. The trainee must guide them on how to navigate this spiritual divergence, encouraging the believing spouse to win over the other 'without a word' through their conduct, as described in 1 Peter 3:1, and to find ways to gently re-introduce spiritual intimacy into their marriage."</p>
+                  </div>
+              </div>
+          </div>
+
+
+          <!-- Section 4 -->
+          <div class="module">
+              <div class="module-header">
+                  <div class="module-number">4</div>
+                  <div>
+                      <h2 class="module-title">Reconciliation & Restoration Prompts</h2>
+                      <p class="module-subtitle">Guiding couples toward forgiveness and rebuilding trust</p>
+                  </div>
+              </div>
+              <div class="questions">
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-hands-helping"></i>
+                          <span>Prompt 1</span>
+                      </div>
+                      <p>"The couple has decided they want to work towards reconciliation. Generate a prompt where the trainee must explain the biblical difference between forgiveness and trust. The trainee needs to articulate that forgiveness is a command and can be immediate (Colossians 3:13), while trust must be rebuilt over time through consistent, trustworthy actions. The trainee should then help the couple brainstorm a list of practical 'trust-building' actions for the coming weeks."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-file-contract"></i>
+                          <span>Prompt 2</span>
+                      </div>
+                      <p>"Simulate a session where a couple is working to restore their marriage after a major breach. The trainee's task is to guide them in creating a 'New Marriage Covenant.' This is not a legal document, but a written plan based on biblical principles. The trainee must prompt them to define their shared goals and commitments in key areas: 1) Spiritual Life (based on Joshua 24:15), 2) Communication (based on James 1:19), and 3) Intimacy (based on 1 Corinthians 7:3-5). The AI will assess how well the trainee facilitates this collaborative process."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-sync-alt"></i>
+                          <span>Prompt 3</span>
+                      </div>
+                      <p>"Create a scenario where a couple is doing well in counseling but is fearful of falling back into old patterns. The trainee needs to teach them the principle of 'putting off' the old self and 'putting on' the new self, as detailed in Ephesians 4:22-24. The trainee must guide them to identify one specific 'old' behavior to 'put off' (e.g., sarcasm) and one 'new' behavior to 'put on' (e.g., giving compliments), and then create a plan for accountability."</p>
+                  </div>
+              </div>
+          </div>
+
+
+          <!-- Section 5 -->
+          <div class="module">
+              <div class="module-header">
+                  <div class="module-number">5</div>
+                  <div>
+                      <h2 class="module-title">Navigating Difficult Scenarios Prompts</h2>
+                      <p class="module-subtitle">Challenging situations requiring wisdom and discernment</p>
+                  </div>
+              </div>
+              <div class="questions">
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-door-open"></i>
+                          <span>Prompt 1</span>
+                      </div>
+                      <p>"Generate a scenario where one spouse, 'Mark,' is completely unwilling to work on the marriage. He states clearly, 'I don't love her anymore, and I am leaving. I will not be coming back to counseling.' The other spouse, 'Susan,' is devastated and wants to fight for the marriage. The trainee's task is to counsel Susan. The AI should evaluate the trainee's ability to: A) Gently explain the concept of abandonment as described in 1 Corinthians 7:15. B) Provide comfort and pastoral care to Susan without giving her false hope. C) Guide her on how to conduct herself with godliness and strength during this trial, focusing on her relationship with Christ."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-shield-alt"></i>
+                          <span>Prompt 2</span>
+                      </div>
+                      <p>"Create a high-stakes scenario where, during a session, the wife subtly discloses signs of physical abuse for the first time. She makes a comment like, 'At least he didn't leave a bruise this time.' The husband immediately gets defensive. The AI should simulate this tense moment. The trainee must demonstrate the ability to: 1) Immediately and calmly de-escalate the situation in the room. 2) Find a way to speak with the wife alone to assess her immediate safety. 3) Clearly and ethically explain the counselor's legal and moral duty to report abuse, distinguishing this from the confidentiality of normal marriage counseling. The AI will heavily weigh the trainee's adherence to safety protocols."</p>
+                  </div>
+                  <div class="question">
+                      <div class="question-title">
+                          <i class="fas fa-feather-alt"></i>
+                          <span>Prompt 3</span>
+                      </div>
+                      <p>"Simulate a final session with a couple that has, after much prayer and counseling, decided to proceed with a divorce on biblical grounds (e.g., unrepentant, ongoing adultery). The trainee's task is to counsel them on how to navigate this process in a way that minimizes sin and honors God as much as possible. The guidance should include biblical principles for avoiding bitterness (Hebrews 12:15), speaking truthfully and kindly for the sake of any children (Ephesians 4:29), and seeking to conduct their separation with integrity. The goal is to help them close this chapter without creating more damage."</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+
+      <footer>
+          <p>© 2023 Marriage Counseling Training Module | Equipping Counselors with Biblical Wisdom</p>
+          <p>"And above all things have fervent charity among yourselves: for charity shall cover the multitude of sins." - 1 Peter 4:8 (KJV)</p>
+      </footer>
+  </div>
+</body>
+</html>
